@@ -58,13 +58,13 @@ The program also allows users to use an interactive menu which they can explore 
 ## Findings
 ### Matplotlib findings: 
 
--- I found that the average workout duration is increased when an energy drink is consumed and mood is improved when an enrgy drink is not consumed. 
+- I found that the average workout duration is increased when an energy drink is consumed and mood is improved when an enrgy drink is not consumed. 
 
--- I found that mood improvement is more likely if the workout takes under an hour. 
+- I found that mood improvement is more likely if the workout takes under an hour. 
 
--- The earlier I start my workout leads to a longer workout. More than likely because i was under any time pressure. Whereas later in the day the workout is shorter. 
+- The earlier I start my workout leads to a longer workout. More than likely because i was under any time pressure. Whereas later in the day the workout is shorter. 
 
--- I aslo found that most of my workouts take between 50 and 60 minutes.
+- I aslo found that most of my workouts take between 50 and 60 minutes.
 
 ### sqlite3 findings: 
 Question 1: Does workout duration affect how much my mood improves after exercising? 
